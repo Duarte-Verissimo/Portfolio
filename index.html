@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Duarte Veríssimo - Junior Web Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="icon" href="assets/icons/favicon.ico" type="image/x-icon" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              inter: ["Inter", "sans-serif"],
+            },
+            colors: {
+              "dark-bg": "#121314",
+              "dark-text": "#f4f4f4",
+              "dark-muted": "#b0b0b0",
+              "dark-accent": "#4a9eff",
+              "dark-border": "#2a2a2a",
+              "dark-card": "#1a1b1c",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="font-inter bg-dark-bg text-dark-text leading-relaxed">
+    <!-- Navigation -->
+    <nav
+      class="fixed top-0 w-full bg-dark-bg/95 backdrop-blur-[10px] border-b border-dark-border z-[1000] py-[15px]"
+    >
+      <div
+        class="max-w-[1000px] mx-auto px-5 flex justify-between items-center"
+      >
+        <div class="font-semibold text-lg">Duarte Veríssimo</div>
+        <div class="hidden md:flex gap-[30px]">
+          <a
+            href="#about"
+            class="text-dark-muted font-medium hover:text-dark-text transition-colors duration-300 nav-link"
+            >Sobre</a
+          >
+          <a
+            href="#experience"
+            class="text-dark-muted font-medium hover:text-dark-text transition-colors duration-300 nav-link"
+            >Experiência</a
+          >
+          <a
+            href="#projects"
+            class="text-dark-muted font-medium hover:text-dark-text transition-colors duration-300 nav-link"
+            >Projetos</a
+          >
+          <a
+            href="#contact"
+            class="text-dark-muted font-medium hover:text-dark-text transition-colors duration-300 nav-link"
+            >Contacto</a
+          >
+        </div>
+        <button
+          class="md:hidden bg-transparent border-none text-dark-text text-xl cursor-pointer"
+          id="mobile-menu"
+        >
+          <svg
+            class="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            ></path>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation Menu -->
+      <div
+        id="mobile-nav"
+        class="hidden md:hidden bg-dark-bg border-t border-dark-border"
+      >
+        <div class="max-w-[1000px] mx-auto px-5 py-4 flex flex-col gap-4">
+          <a
+            href="#about"
+            class="text-dark-muted font-medium hover:text-dark-text transition-colors duration-300 nav-link"
+            >Sobre</a
+          >
+          <a
+            href="#experience"
+            class="text-dark-muted font-medium hover:text-dark-text transition-colors duration-300 nav-link"
+            >Experiência</a
+          >
+          <a
+            href="#projects"
+            class="text-dark-muted font-medium hover:text-dark-text transition-colors duration-300 nav-link"
+            >Projetos</a
+          >
+          <a
+            href="#contact"
+            class="text-dark-muted font-medium hover:text-dark-text transition-colors duration-300 nav-link"
+            >Contactos</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="pt-[120px] pb-20 text-center section">
+      <div class="max-w-[1000px] mx-auto px-5">
+        <h1 class="text-5xl md:text-6xl font-bold mb-4">Duarte Veríssimo</h1>
+        <p class="text-xl text-dark-muted mb-6">
+          Junior Web Developer & Estudante de Engenharia Informática
+        </p>
+        <!--     <p class="text-lg max-w-[1400px] mx-auto mb-10 leading-[1.7] text-left">
+          <span class="text-dark-accent font-semibold"
+            >Software Developer Júnior</span
+          >
+          com experiência comprovada em desenvolvimento de soluções
+          <span class="text-dark-accent font-medium">front-end</span> e
+          <span class="text-dark-accent font-medium">full-stack web</span>
+          (<span
+            class="bg-dark-accent/20 text-dark-accent px-2 py-1 rounded font-medium"
+            >WordPress</span
+          >,
+          <span
+            class="bg-dark-accent/20 text-dark-accent px-2 py-1 rounded font-medium"
+            >React</span
+          >),
+          <span class="text-dark-accent font-medium">integração de APIs</span> e
+          forte capacidade de entrega em ambientes colaborativos.
+          <span class="text-dark-accent font-medium"
+            >Background sólido em marketing digital</span
+          >
+          reforça a visão de produto e a comunicação com clientes e equipas de
+          projeto.
+          <span class="font-semibold text-dark-text"
+            >Proativo, focado na resolução de problemas</span
+          >, com
+          <span class="text-dark-accent font-medium">portfólio público</span> e
+          orientação a
+          <span class="text-dark-accent font-medium"
+            >resultados mensuráveis</span
+          >.
+        </p>-->
+        <div class="flex items-center justify-center gap-3 sm:gap-x-5">
+          <a
+            href="mailto:duarteverissimo764@gmail.com"
+            class="bg-white dark:bg-gray-900 dark:border-gray-700 dark:hover:bg-gray-800 rounded-lg hover:bg-gray-100 duration-300 transition-colors border px-8 py-2.5"
+          >
+            <svg
+              class="w-5 h-5 sm:h-6 sm:w-6"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z"
+                stroke="#98A2B3"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                fill="none"
+              />
+              <path
+                d="M22 6L12 13L2 6"
+                stroke="#98A2B3"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+
+          <a
+            href="https://github.com/Duarte-Verissimo"
+            target="_blank"
+            class="bg-white dark:bg-gray-900 dark:border-gray-700 dark:hover:bg-gray-800 rounded-lg hover:bg-gray-100 duration-300 transition-colors border px-8 py-2.5"
+          >
+            <svg
+              class="w-5 h-5 sm:h-6 sm:w-6"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M12 2C6.477 2 2 6.463 2 11.97c0 4.404 2.865 8.14 6.839 9.458.5.092.682-.216.682-.48 0-.236-.008-.864-.013-1.695-2.782.602-3.369-1.337-3.369-1.337-.454-1.151-1.11-1.458-1.11-1.458-.908-.618.069-.606.069-.606 1.003.07 1.531 1.027 1.531 1.027.892 1.524 2.341 1.084 2.91.828.092-.643.35-1.083.636-1.332-2.22-.251-4.555-1.107-4.555-4.927 0-1.088.39-1.979 1.029-2.675-.103-.252-.446-1.266.098-2.638 0 0 .84-.268 2.75 1.022A9.606 9.606 0 0112 6.82c.85.004 1.705.114 2.504.336 1.909-1.29 2.747-1.022 2.747-1.022.546 1.372.202 2.386.1 2.638.64.696 1.028 1.587 1.028 2.675 0 3.83-2.339 4.673-4.566 4.92.359.307.678.915.678 1.846 0 1.332-.012 2.407-.012 2.734 0 .267.18.577.688.48C19.137 20.107 22 16.373 22 11.969 22 6.463 17.522 2 12 2z"
+                fill="#98A2B3"
+              />
+            </svg>
+          </a>
+
+          <a
+            href="https://linkedin.com/in/duarte-veríssimo-191213228"
+            target="_blank"
+            class="bg-white dark:bg-gray-900 dark:border-gray-700 dark:hover:bg-gray-800 rounded-lg hover:bg-gray-100 duration-300 transition-colors border px-8 py-2.5"
+          >
+            <svg
+              class="w-5 h-5 sm:h-6 sm:w-6"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                fill="#98A2B3"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 section">
+      <div class="max-w-[1000px] mx-auto px-5">
+        <h2 class="text-3xl font-semibold mb-10 text-center">Sobre Mim</h2>
+        <div class="grid md:grid-cols-[2fr_1fr] gap-12 items-start">
+          <div class="space-y-5">
+            <p class="mb-5 text-base leading-[1.7]">
+              Trabalho como Junior Web Developer desde março de 2024, onde
+              desenvolvo soluções front-end e full-stack web. Tenho experiência
+              comprovada no desenvolvimento de 10+ websites WordPress
+              customizados, integração de APIs e otimização de performance que
+              resultou em melhorias de até 30% no tempo de carregamento.
+            </p>
+            <p class="mb-5 text-base leading-[1.7]">
+              Paralelamente, estou a concluir a licenciatura em Engenharia
+              Informática na Universidade Lusófona, onde mantenho uma
+              classificação de 16/20 valores. O meu background em marketing
+              digital reforça a visão de produto e facilita a comunicação com
+              clientes e equipas de projeto.
+            </p>
+            <p class="mb-5 text-base leading-[1.7]">
+              Sou proativo, focado na resolução de problemas, com portfólio
+              público e orientação a resultados mensuráveis em ambientes
+              colaborativos.
+            </p>
+          </div>
+          <div class="skills">
+            <span
+              class="text-xl mb-5 bg-dark-accent/20 text-dark-accent px-2 py-1 rounded font-medium inline-block"
+            >
+              Stack Técnica
+            </span>
+            <ul class="list-none mt-5">
+              <li
+                class="py-2 border-b border-dark-border font-medium last:border-b-0"
+              >
+                <span class="text-dark-accent">Front-end:</span> React,
+                JavaScript, TypeScript
+              </li>
+              <li
+                class="py-2 border-b border-dark-border font-medium last:border-b-0"
+              >
+                <span class="text-dark-accent">Back-end:</span> PHP, Laravel
+                Blade, Node.js
+              </li>
+              <li
+                class="py-2 border-b border-dark-border font-medium last:border-b-0"
+              >
+                <span class="text-dark-accent">CMS:</span> WordPress (temas e
+                plugins)
+              </li>
+              <li
+                class="py-2 border-b border-dark-border font-medium last:border-b-0"
+              >
+                <span class="text-dark-accent">Styling:</span> TailwindCSS,
+                HTML, CSS
+              </li>
+              <li
+                class="py-2 border-b border-dark-border font-medium last:border-b-0"
+              >
+                <span class="text-dark-accent">Tools:</span> Git, GitHub, npm,
+                Figma
+              </li>
+              <li
+                class="py-2 border-b border-dark-border font-medium last:border-b-0"
+              >
+                <span class="text-dark-accent">Outros:</span> REST APIs, MySQL,
+                Google Cloud
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20 section">
+      <div class="max-w-[1000px] mx-auto px-5">
+        <h2 class="text-3xl font-semibold mb-10 text-center">Experiência</h2>
+        <div class="max-w-[800px] mx-auto">
+          <div
+            class="bg-dark-card border border-dark-border rounded-lg p-[30px] mb-5 timeline-item"
+          >
+            <div
+              class="text-dark-accent font-semibold text-sm uppercase tracking-wider mb-[10px] date"
+            >
+              Mar 2024 - Presente
+            </div>
+            <h3 class="text-[22px] mb-1">Junior Web Developer</h3>
+            <h4 class="text-dark-muted font-medium mb-5">
+              Marketividade - Marketing, Comunicação e Vendas, Lda | Lisboa
+            </h4>
+            <ul class="list-none">
+              <li
+                class="mb-2 pl-5 relative before:content-['→'] before:absolute before:left-0 before:text-dark-accent"
+              >
+                Desenvolvimento de 10+ websites WordPress customizados, com
+                integrações avançadas de APIs (pagamentos, CRMs, automação)
+              </li>
+              <li
+                class="mb-2 pl-5 relative before:content-['→'] before:absolute before:left-0 before:text-dark-accent"
+              >
+                Redução do tempo de carregamento dos sites até 30%, aumentando
+                performance e rankings SEO (visibilidade orgânica cresceu +15%)
+              </li>
+              <li
+                class="mb-2 pl-5 relative before:content-['→'] before:absolute before:left-0 before:text-dark-accent"
+              >
+                Automatização de fluxos de trabalho, eliminando tarefas manuais
+                repetitivas de clientes empresariais
+              </li>
+              <li
+                class="mb-2 pl-5 relative before:content-['→'] before:absolute before:left-0 before:text-dark-accent"
+              >
+                Entrega de projetos em colaboração direta com equipas de design,
+                área de negócio e clientes finais
+              </li>
+              <li
+                class="mb-2 pl-5 relative before:content-['→'] before:absolute before:left-0 before:text-dark-accent"
+              >
+                Produção de documentação técnica clara e comunicação regular com
+                clientes e equipa
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-20 section">
+      <div class="max-w-[1000px] mx-auto px-5">
+        <h2 class="text-3xl font-semibold mb-10 text-center">Educação</h2>
+        <div class="grid md:grid-cols-1 gap-[20px] max-w-[800px] mx-auto">
+          <div
+            class="bg-dark-card border border-dark-border rounded-lg p-6 education-item"
+          >
+            <h3 class="text-lg mb-2">Licenciatura em Engenharia Informática</h3>
+            <h4 class="text-dark-muted font-medium mb-[10px]">
+              Universidade Lusófona de Humanidades e Tecnologias
+            </h4>
+            <div
+              class="text-dark-accent font-semibold text-[13px] uppercase tracking-wider mb-4 date"
+            >
+              Set 2024 - Presente | Classificação Atual: 16/20
+            </div>
+            <p class="text-sm leading-relaxed">
+              Foco em programação, algoritmos e estruturas de dados. Projetos
+              desenvolvidos em Kotlin, Java e C.
+            </p>
+          </div>
+
+          <div
+            class="bg-dark-card border border-dark-border rounded-lg p-6 education-item"
+          >
+            <h3 class="text-lg mb-2">Pós-Graduação em Marketing Digital</h3>
+            <h4 class="text-dark-muted font-medium mb-[10px]">
+              Universidade Lusófona de Humanidades e Tecnologias
+            </h4>
+            <div
+              class="text-dark-accent font-semibold text-[13px] uppercase tracking-wider mb-4 date"
+            >
+              2021 - 2022 | Classificação: 16/20
+            </div>
+            <p class="text-sm leading-relaxed">
+              Background em marketing digital que reforça a visão de produto e
+              comunicação com clientes.
+            </p>
+          </div>
+
+          <div
+            class="bg-dark-card border border-dark-border rounded-lg p-6 education-item"
+          >
+            <h3 class="text-lg mb-2">
+              Licenciatura em Comunicação Social e Cultural
+            </h3>
+            <h4 class="text-dark-muted font-medium mb-[10px]">
+              Universidade Católica Portuguesa
+            </h4>
+            <div
+              class="text-dark-accent font-semibold text-[13px] uppercase tracking-wider mb-4 date"
+            >
+              2018 - 2021 | Classificação: 14/20
+            </div>
+            <p class="text-sm leading-relaxed">
+              Base sólida em comunicação e competências complementares para
+              trabalho em equipas multidisciplinares.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 section">
+      <div class="max-w-[1000px] mx-auto px-5">
+        <h2 class="text-3xl font-semibold mb-10 text-center">
+          Projetos de Portfólio
+        </h2>
+        <div class="max-w-[800px] mx-auto space-y-6">
+          <div
+            class="bg-dark-card border border-dark-border rounded-lg p-[30px] project"
+          >
+            <h3 class="text-[22px] mb-4">
+              Calculadora de Rendimento Líquido - "Bea"
+            </h3>
+            <p class="mb-5 leading-[1.7]">
+              Aplicação web para simulação de salários líquidos em vários
+              regimes fiscais. Suporta Portugal, Brasil e Espanha com
+              visualização interativa de gráficos. Foco na usabilidade, cálculo
+              em tempo real e arquitetura escalável.
+            </p>
+            <div class="flex flex-wrap gap-2 mb-5 tech-stack">
+              <span
+                class="bg-dark-border text-dark-text py-1 px-[10px] rounded text-xs font-medium"
+                >React</span
+              >
+              <span
+                class="bg-dark-border text-dark-text py-1 px-[10px] rounded text-xs font-medium"
+                >TypeScript</span
+              >
+              <span
+                class="bg-dark-border text-dark-text py-1 px-[10px] rounded text-xs font-medium"
+                >TailwindCSS</span
+              >
+              <span
+                class="bg-dark-border text-dark-text py-1 px-[10px] rounded text-xs font-medium"
+                >Chart.js</span
+              >
+              <span
+                class="bg-dark-border text-dark-text py-1 px-[10px] rounded text-xs font-medium"
+                >Vite</span
+              >
+            </div>
+            <div class="project-links">
+              <a
+                href="https://github.com/Duarte-Verissimo/Bea."
+                target="_blank"
+                class="text-dark-accent no-underline font-medium hover:underline"
+                >Ver no GitHub</a
+              >
+            </div>
+          </div>
+
+          <div
+            class="bg-dark-card border border-dark-border rounded-lg p-[30px] project"
+          >
+            <h3 class="text-[22px] mb-4">Tema WordPress Sage - Landing Page</h3>
+            <p class="mb-5 leading-[1.7]">
+              Tema WordPress personalizado desenvolvido com Blade e TailwindCSS.
+              Otimizado para performance, escalabilidade e integrações com
+              produtos digitais.
+            </p>
+            <div class="flex flex-wrap gap-2 mb-5 tech-stack">
+              <span
+                class="bg-dark-border text-dark-text py-1 px-[10px] rounded text-xs font-medium"
+                >WordPress</span
+              >
+              <span
+                class="bg-dark-border text-dark-text py-1 px-[10px] rounded text-xs font-medium"
+                >PHP</span
+              >
+              <span
+                class="bg-dark-border text-dark-text py-1 px-[10px] rounded text-xs font-medium"
+                >Laravel Blade</span
+              >
+              <span
+                class="bg-dark-border text-dark-text py-1 px-[10px] rounded text-xs font-medium"
+                >TailwindCSS</span
+              >
+            </div>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-6">
+            <div
+              class="bg-dark-card border border-dark-border rounded-lg p-6 project"
+            >
+              <h3 class="text-lg mb-3">App de Gestão IMDB - Java</h3>
+              <p class="mb-4 text-sm leading-relaxed">
+                Aplicação desktop com modularidade OOP, foco na organização e
+                tratamento de dados.
+              </p>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="bg-dark-border text-dark-text py-1 px-2 rounded text-xs"
+                  >Java</span
+                >
+                <span
+                  class="bg-dark-border text-dark-text py-1 px-2 rounded text-xs"
+                  >OOP</span
+                >
+              </div>
+            </div>
+
+            <div
+              class="bg-dark-card border border-dark-border rounded-lg p-6 project"
+            >
+              <h3 class="text-lg mb-3">
+                Mini-jogo "Arrebenta o Balão" - Kotlin
+              </h3>
+              <p class="mb-4 text-sm leading-relaxed">
+                Jogo interativo, aplicação prática de lógica e estruturas
+                básicas em Kotlin.
+              </p>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="bg-dark-border text-dark-text py-1 px-2 rounded text-xs"
+                  >Kotlin</span
+                >
+                <span
+                  class="bg-dark-border text-dark-text py-1 px-2 rounded text-xs"
+                  >Game Dev</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 text-center section">
+      <div class="max-w-[1000px] mx-auto px-5">
+        <h2 class="text-3xl font-semibold mb-6">Contactos</h2>
+
+        <div class="max-w-[500px] mx-auto contact-info">
+          <div
+            class="flex justify-between items-center py-4 border-b border-dark-border contact-item last:border-b-0 md:flex-col md:items-start md:gap-1"
+          >
+            <span class="font-medium text-dark-muted text-sm">Email:</span>
+            <a
+              href="mailto:duarteverissimo764@gmail.com"
+              class="text-dark-accent no-underline hover:underline"
+              >duarteverissimo764@gmail.com</a
+            >
+          </div>
+          <div
+            class="flex justify-between items-center py-4 border-b border-dark-border contact-item last:border-b-0 md:flex-col md:items-start md:gap-1"
+          >
+            <span class="font-medium text-dark-muted text-sm">Telefone:</span>
+            <a
+              href="tel:+351935605657"
+              class="text-dark-accent no-underline hover:underline"
+              >935 605 657</a
+            >
+          </div>
+          <div
+            class="flex justify-between items-center py-4 border-b border-dark-border contact-item last:border-b-0 md:flex-col md:items-start md:gap-1"
+          >
+            <span class="font-medium text-dark-muted text-sm">LinkedIn:</span>
+            <a
+              href="https://linkedin.com/in/duarte-veríssimo-191213228"
+              target="_blank"
+              class="text-dark-accent no-underline hover:underline"
+              >Duarte Veríssimo</a
+            >
+          </div>
+          <div
+            class="flex justify-between items-center py-4 border-b border-dark-border contact-item last:border-b-0 md:flex-col md:items-start md:gap-1"
+          >
+            <span class="font-medium text-dark-muted text-sm">GitHub:</span>
+            <a
+              href="https://github.com/Duarte-Verissimo"
+              target="_blank"
+              class="text-dark-accent no-underline hover:underline"
+              >Duarte-Verissimo</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer
+      class="border-t border-dark-border py-[30px] text-center text-dark-muted"
+    >
+      <div class="max-w-[1000px] mx-auto px-5">
+        <p>&copy; 2024 Duarte Veríssimo</p>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

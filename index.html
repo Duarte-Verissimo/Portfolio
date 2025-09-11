@@ -219,6 +219,24 @@
               />
             </svg>
           </a>
+
+          <a
+            href="https://x.com/Du4rteVerissimo"
+            target="_blank"
+            class="bg-white dark:bg-gray-900 dark:border-gray-700 dark:hover:bg-gray-800 rounded-lg hover:bg-gray-100 duration-300 transition-colors border px-8 py-2.5"
+          >
+            <svg
+              class="w-5 h-5 sm:h-6 sm:w-6"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+                fill="#98A2B3"
+              />
+            </svg>
+          </a>
         </div>
       </div>
     </header>
@@ -251,22 +269,22 @@
           </div>
           <div class="skills">
             <span
-              class="text-xl mb-5 bg-dark-accent/20 text-dark-accent px-2 py-1 rounded font-medium inline-block"
+              class="text-xl mb-1 bg-dark-accent/20 text-dark-accent px-2 py-1 rounded font-medium inline-block"
             >
               Stack Técnica
             </span>
-            <ul class="list-none mt-5">
+            <ul class="list-none mt-1">
               <li
                 class="py-2 border-b border-dark-border font-medium last:border-b-0"
               >
                 <span class="text-dark-accent">Front-end:</span> React,
-                JavaScript, TypeScript
+                JavaScript, TypeScript, NextJS, Vite
               </li>
               <li
                 class="py-2 border-b border-dark-border font-medium last:border-b-0"
               >
                 <span class="text-dark-accent">Back-end:</span> PHP, Laravel
-                Blade, Node.js
+                Blade, Node.js, Supabase
               </li>
               <li
                 class="py-2 border-b border-dark-border font-medium last:border-b-0"
@@ -284,13 +302,13 @@
                 class="py-2 border-b border-dark-border font-medium last:border-b-0"
               >
                 <span class="text-dark-accent">Tools:</span> Git, GitHub, npm,
-                Figma
+                Figma, Jest, GitHub Actions
               </li>
               <li
                 class="py-2 border-b border-dark-border font-medium last:border-b-0"
               >
                 <span class="text-dark-accent">Outros:</span> REST APIs, MySQL,
-                Google Cloud
+                Google Cloud, Testes Unitários, CI/CD
               </li>
             </ul>
           </div>
@@ -427,13 +445,14 @@
             class="bg-dark-card border border-dark-border rounded-lg p-[30px] project"
           >
             <h3 class="text-[22px] mb-4">
-              Calculadora de Rendimento Líquido - "Bea"
+              BeaApp - Calculadora de Rendimento Líquido
             </h3>
             <p class="mb-5 leading-[1.7]">
-              Aplicação web para simulação de salários líquidos em vários
-              regimes fiscais. Suporta Portugal, Brasil e Espanha com
-              visualização interativa de gráficos. Foco na usabilidade, cálculo
-              em tempo real e arquitetura escalável.
+              BeaApp é uma aplicação web moderna desenvolvida com Next.js 15+
+              que oferece uma experiência de utilizador intuitiva e visualmente
+              apelativa. A aplicação utiliza uma paleta de cores suaves e
+              acolhedoras com tons de rosa, bege e cinzento, criando uma
+              atmosfera convidativa para os utilizadores.
             </p>
             <div class="flex flex-wrap gap-2 mb-5 tech-stack">
               <span
@@ -450,20 +469,30 @@
               >
               <span
                 class="bg-dark-border text-dark-text py-1 px-[10px] rounded text-xs font-medium"
-                >Chart.js</span
+                >Supabase</span
               >
               <span
                 class="bg-dark-border text-dark-text py-1 px-[10px] rounded text-xs font-medium"
-                >Vite</span
+                >NextJS</span
+              >
+              <span
+                class="bg-dark-border text-dark-text py-1 px-[10px] rounded text-xs font-medium"
+                >GitHub Actions</span
               >
             </div>
-            <div class="project-links">
+            <div class="project-links flex gap-4">
               <a
-                href="https://github.com/Duarte-Verissimo/Bea."
+                href="https://github.com/Duarte-Verissimo/BeaApp"
                 target="_blank"
                 class="text-dark-accent no-underline font-medium hover:underline"
                 >Ver no GitHub</a
               >
+              <button
+                onclick="openImageModal()"
+                class="text-dark-accent no-underline font-medium hover:underline cursor-pointer bg-transparent border-none"
+              >
+                Ver Imagem
+              </button>
             </div>
           </div>
 
@@ -543,6 +572,26 @@
       </div>
     </section>
 
+    <!-- Image Modal -->
+    <div
+      id="imageModal"
+      class="fixed inset-0 bg-black bg-opacity-75 flex items-center justify-center z-[9999] hidden"
+    >
+      <div class="relative max-w-4xl max-h-[90vh] mx-4">
+        <button
+          onclick="closeImageModal()"
+          class="absolute -top-10 right-0 text-white text-2xl hover:text-gray-300 transition-colors"
+        >
+          ✕
+        </button>
+        <img
+          src="images/app-screenshot.png"
+          alt="BeaApp Screenshot"
+          class="max-w-full max-h-full object-contain rounded-lg shadow-2xl"
+        />
+      </div>
+    </div>
+
     <!-- Contact Section -->
     <section id="contact" class="py-20 text-center section">
       <div class="max-w-[1000px] mx-auto px-5">
@@ -605,5 +654,32 @@
     </footer>
 
     <script src="js/main.js"></script>
+    <script>
+      function openImageModal() {
+        document.getElementById("imageModal").classList.remove("hidden");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeImageModal() {
+        document.getElementById("imageModal").classList.add("hidden");
+        document.body.style.overflow = "auto";
+      }
+
+      // Close modal when clicking outside the image
+      document
+        .getElementById("imageModal")
+        .addEventListener("click", function (e) {
+          if (e.target === this) {
+            closeImageModal();
+          }
+        });
+
+      // Close modal with Escape key
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") {
+          closeImageModal();
+        }
+      });
+    </script>
   </body>
 </html>

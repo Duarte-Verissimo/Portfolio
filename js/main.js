@@ -1,32 +1,38 @@
 // JavaScript for Portfolio Website
 
 document.addEventListener("DOMContentLoaded", function () {
-  // Mobile menu functionality
   const mobileMenuButton = document.getElementById("mobile-menu");
   const mobileMenuNav = document.getElementById("mobile-nav");
 
   if (mobileMenuButton && mobileMenuNav) {
     mobileMenuButton.addEventListener("click", function () {
-      mobileMenuNav.classList.toggle("hidden");
+      const isOpen = mobileMenuNav.classList.toggle("mobile-nav--open");
+      mobileMenuNav.setAttribute("aria-hidden", String(!isOpen));
+      mobileMenuButton.setAttribute("aria-expanded", String(isOpen));
     });
   }
 
-  // Close mobile menu when clicking on a link
   const mobileNavLinks = document.querySelectorAll("#mobile-nav .nav-link");
   mobileNavLinks.forEach((link) => {
     link.addEventListener("click", function () {
-      if (mobileMenuNav) {
-        mobileMenuNav.classList.add("hidden");
+      if (mobileMenuNav && mobileMenuButton) {
+        mobileMenuNav.classList.remove("mobile-nav--open");
+        mobileMenuNav.setAttribute("aria-hidden", "true");
+        mobileMenuButton.setAttribute("aria-expanded", "false");
       }
     });
   });
 
-  // Smooth scrolling for all navigation links
   const navLinks = document.querySelectorAll(".nav-link");
   navLinks.forEach((link) => {
     link.addEventListener("click", function (e) {
+      const href = this.getAttribute("href");
+      if (!href || !href.startsWith("#")) {
+        return;
+      }
+
       e.preventDefault();
-      const targetId = this.getAttribute("href").substring(1);
+      const targetId = href.substring(1);
       const targetElement = document.getElementById(targetId);
 
       if (targetElement) {
@@ -39,15 +45,14 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 });
 
-// Handle window resize - Fix undefined variables
 window.addEventListener("resize", function () {
   const mobileMenuNav = document.getElementById("mobile-nav");
+  const mobileMenuButton = document.getElementById("mobile-menu");
 
-  if (window.innerWidth > 768) {
-    // Close mobile menu on larger screens
-    if (mobileMenuNav) {
-      mobileMenuNav.classList.add("hidden");
-    }
+  if (window.innerWidth > 768 && mobileMenuNav && mobileMenuButton) {
+    mobileMenuNav.classList.remove("mobile-nav--open");
+    mobileMenuNav.setAttribute("aria-hidden", "true");
+    mobileMenuButton.setAttribute("aria-expanded", "false");
   }
 });
 
@@ -114,5 +119,35 @@ window.addEventListener("scroll", () => {
     } else {
       navbar.style.backgroundColor = "rgba(18, 19, 20, 0.95)";
     }
+  }
+});
+
+const imageModal = document.getElementById("imageModal");
+
+window.openImageModal = function openImageModal() {
+  if (imageModal) {
+    imageModal.classList.add("image-modal--visible");
+    imageModal.setAttribute("aria-hidden", "false");
+  }
+};
+
+window.closeImageModal = function closeImageModal() {
+  if (imageModal) {
+    imageModal.classList.remove("image-modal--visible");
+    imageModal.setAttribute("aria-hidden", "true");
+  }
+};
+
+if (imageModal) {
+  imageModal.addEventListener("click", (event) => {
+    if (event.target === imageModal) {
+      window.closeImageModal();
+    }
+  });
+}
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
+    window.closeImageModal();
   }
 });

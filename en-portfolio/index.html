@@ -14,75 +14,94 @@
     <script src="/js/main.js" defer></script>
   </head>
   <body>
-    <header>
-      <nav class="site-nav" aria-label="Main navigation">
-        <div class="container site-nav__inner">
-          <a class="site-nav__brand" href="#home">Duarte Veríssimo</a>
-          <div class="site-nav__links" role="menubar">
-            <a href="#about" class="site-nav__link nav-link" role="menuitem"
-              >About</a
-            >
-            <a
-              href="#experience"
-              class="site-nav__link nav-link"
-              role="menuitem"
-              >Experience</a
-            >
-            <a href="#projects" class="site-nav__link nav-link" role="menuitem"
-              >Projects</a
-            >
-            <a href="#contact" class="site-nav__link nav-link" role="menuitem"
-              >Contact</a
-            >
-          </div>
-
-          <div class="language-switcher">
-            <a href="/index.html">PT</a>
-            <span>|</span>
-            <a href="/en-portfolio/index.html">EN</a>
-          </div>
-          <button
-            class="site-nav__toggle"
-            id="mobile-menu"
-            aria-expanded="false"
-            aria-controls="mobile-nav"
-            type="button"
+<header>
+ <nav class="site-nav" aria-label="Main navigation">
+      <div class="container site-nav__inner">
+        <a class="site-nav__brand" href="#home">Duarte Veríssimo</a>
+        <div class="site-nav__links" role="menubar">
+          <a href="#about" class="site-nav__link nav-link" role="menuitem"
+            >About</a
           >
-            <span class="sr-only">Open menu</span>
-            <svg
-              class="site-nav__toggle-icon"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              aria-hidden="true"
-            >
-              <path
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                stroke-width="2"
-                d="M4 6h16M4 12h16M4 18h16"
-              ></path>
-            </svg>
-          </button>
+          <a href="#experience"
+            class="site-nav__link nav-link"
+            role="menuitem"
+            >Experience</a
+          >
+          <a href="#education" class="site-nav__link nav-link" role="menuitem"
+            >Education</a>
+
+          <a href="#projects" class="site-nav__link nav-link" role="menuitem"
+            >Projects</a
+          >
+          <a href="#contact" class="site-nav__link nav-link" role="menuitem"
+            >Contact</a
+          >
         </div>
-        <div id="mobile-nav" class="mobile-nav" aria-hidden="true">
-          <div class="container mobile-nav__links">
-            <a href="#about" class="mobile-nav__link nav-link">About</a>
-            <a href="#experience" class="mobile-nav__link nav-link"
-              >Experience</a
-            >
-            <a href="#projects" class="mobile-nav__link nav-link">Projects</a>
-            <a href="#contact" class="mobile-nav__link nav-link">Contact</a>
-          </div>
+
+        <div class="Idioma">
+          <a href="/index.html">PT</a>
+          <span>|</span>
+          <a href="en-portfolio/index.html">EN</a>
         </div>
-      </nav>
-    </header>
+        <button
+          class="site-nav__toggle"
+          id="mobile-menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          type="button"
+        >
+          <span class="sr-only">Open menu</span>
+          <svg
+            class="site-nav__toggle-icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            aria-hidden="true"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            ></path>
+          </svg>
+        </button>
+      </div>
+      <div id="mobile-nav" class="mobile-nav" aria-hidden="true">
+        <div class="container mobile-nav__links">
+          <a href="#about" class="mobile-nav__link nav-link">About</a>
+          <a href="#experience" class="mobile-nav__link nav-link">Experience</a>
+          <a href="#education" class="mobile-nav__link nav-link">Education</a>
+          <a href="#projects" class="mobile-nav__link nav-link">Projects</a>
+          <a href="#contact" class="mobile-nav__link nav-link">Contacts</a>
+        </div>
+      </div>
+    </nav>        
+          <span class="sr-only">Open menu</span>
+          <svg
+            class="site-nav__toggle-icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            aria-hidden="true"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            ></path>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
 
     <section class="hero section" id="home">
       <div class="container hero__inner">
         <h1 class="hero__title">Duarte Veríssimo</h1>
         <p class="hero__subtitle">
-          Junior Web Developer & Computer Engineering Student
+          Web Developer &amp; Computer Engineering Student (2º Year)
         </p>
         <div class="hero__actions">
           <a
@@ -161,31 +180,31 @@
       <div class="container">
         <h2 class="section__title">About Me</h2>
         <div class="about__layout">
+          <figure class="about__photo">
+            <img
+              src="/images/foto-perfil.jpg"
+              alt="Retrato de Duarte Veríssimo"
+            />
+          </figure>
           <div class="about__text">
             <p>
-              I have worked as a Junior Web Developer since March 2024,
-              delivering front-end and full-stack web solutions. I build
-              bespoke WordPress websites, integrate APIs, and optimize
-              performance, achieving load-time improvements of up to 30%.
-            </p>
-            <p>
-              In parallel, I am completing a BSc in Computer Engineering at
-              Universidade Lusófona with a current grade average of 16/20. My
-              background in digital marketing sharpens product vision and
-              supports clear communication with clients and project teams.
-            </p>
-            <p>
-              I am proactive, focused on problem solving, and results-driven,
-              with a public portfolio and experience thriving in collaborative
-              environments.
+              Web Developer with experience building WordPress websites and solid foundations in HTML, CSS, JavaScript, and PHP.
+              Computer Engineering student (Year 2), currently deepening my knowledge by building applications in Next.js and React.
             </p>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+            <div class="container">
+            <h2 class="section__title">Tech Stack</h2>
           <div class="skills">
-            <span class="skills__heading">Tech Stack</span>
+            
             <ul class="skills__list">
               <li class="skills__item">
                 <span class="skills__label">Front-end:</span> React,
-                JavaScript, TypeScript, Next.js, Vite
+                JavaScript, TypeScript, NextJS, Vite
               </li>
               <li class="skills__item">
                 <span class="skills__label">Back-end:</span> PHP, Laravel
@@ -211,6 +230,7 @@
           </div>
         </div>
       </div>
+      </div>
     </section>
 
     <section id="experience" class="section">
@@ -219,30 +239,25 @@
         <div class="timeline">
           <article class="timeline-item section-card">
             <div class="timeline-item__date">Mar 2024 - Present</div>
-            <h3 class="timeline-item__role">Junior Web Developer</h3>
+            <h3 class="timeline-item__role">Web Developer</h3>
             <h4 class="timeline-item__company">
-              Marketividade - Marketing, Comunicação e Vendas, Lda | Lisbon
+              Marketividade - Marketing, Communication and Sales, Lda | Lisbon
             </h4>
             <ul class="timeline-item__list">
               <li>
-                Built over 10 custom WordPress websites with advanced API
-                integrations (payments, CRMs, automation)
+                Delivered 10+ custom WordPress websites with advanced API integrations (payments, CRMs, automation)
               </li>
               <li>
-                Reduced website load times by up to 30%, driving a 15% uplift
-                in SEO ranking and organic visibility
+                Reduced website load times by up to 30%, improving performance and SEO rankings (organic visibility +15%)
               </li>
               <li>
-                Automated workflows that eliminated repetitive manual tasks for
-                enterprise clients
+                Automated workflows, eliminating repetitive manual tasks for enterprise clients
               </li>
               <li>
-                Delivered projects in close collaboration with design, business,
-                and client stakeholders
+                Delivered projects in close collaboration with design teams, business stakeholders, and end clients
               </li>
               <li>
-                Produced clear technical documentation and maintained regular
-                communication with clients and the team
+                Produced clear technical documentation and maintained regular communication with clients and the team
               </li>
             </ul>
           </article>
@@ -256,47 +271,44 @@
         <div class="education-grid">
           <article class="education-item section-card">
             <h3 class="education-item__title">
-              BSc in Computer Engineering
+              Bachelor’s in Computer Engineering
             </h3>
             <h4 class="education-item__institution">
-              Universidade Lusófona de Humanidades e Tecnologias
+              Lusófona University of Humanities and Technologies
             </h4>
             <div class="education-item__date">
               Sep 2024 - Present | Current Grade: 16/20
             </div>
             <p>
-              Focus on programming, algorithms, and data structures. Coursework
-              and projects in Kotlin, Java, and C.
+              Focused on programming, algorithms, and data structures. Projects developed in Kotlin, Java, and C.
             </p>
           </article>
 
           <article class="education-item section-card">
             <h3 class="education-item__title">
-              Postgraduate Degree in Digital Marketing
+              Postgraduate Diploma in Digital Marketing
             </h3>
             <h4 class="education-item__institution">
-              Universidade Lusófona de Humanidades e Tecnologias
+              Lusófona University of Humanities and Technologies
             </h4>
             <div class="education-item__date">
-              2021 - 2022 | Grade: 16/20
+              2021 - 2022 | Classificação: 16/20
             </div>
             <p>
-              Digital marketing background that strengthens product vision and
-              client communication.
+              Background in digital marketing that strengthens product vision and client communication.
             </p>
           </article>
 
           <article class="education-item section-card">
             <h3 class="education-item__title">
-              BA in Social and Cultural Communication
+              Bachelor’s in Social and Cultural Communication
             </h3>
             <h4 class="education-item__institution">
-              Universidade Católica Portuguesa
+              Católica University of Portugal
             </h4>
-            <div class="education-item__date">2018 - 2021 | Grade: 14/20</div>
+            <div class="education-item__date">2018 - 2021 | Classificação: 14/20</div>
             <p>
-              Solid foundation in communication and complementary skills for
-              multidisciplinary teamwork.
+              Strong foundation in communication and complementary skills for multidisciplinary teamwork.
             </p>
           </article>
         </div>
@@ -311,16 +323,12 @@
             <h3 class="project__title">
               BeaApp - Net Income Calculator
             </h3>
-            <p>
-              Bea is a modern web application built with Next.js that helps
-              users calculate their daily revenue quickly and intuitively,
-              delivering a clear, results-oriented experience.
-            </p>
+            <p>Bea is a modern web application built with Next.js that allows users to quickly and intuitively calculate daily net income, providing a clear, results-oriented experience.            </p>
             <div class="tech-stack">
-              <span class="tech-stack__item">Next.js</span>
+              <span class="tech-stack__item">NextJS</span>
               <span class="tech-stack__item">React</span>
               <span class="tech-stack__item">TypeScript</span>
-              <span class="tech-stack__item">TailwindCSS</span>
+              <span class="tech-stack__item">TailwindCSS</span>          
             </div>
             <div class="project-links">
               <a
@@ -335,7 +343,7 @@
                 class="project-links__item project-links__item--button"
                 onclick="openImageModal()"
               >
-                View Screenshot
+                View Image
               </button>
             </div>
           </article>
@@ -348,7 +356,7 @@
         <button
           type="button"
           class="image-modal__close"
-          aria-label="Close image"
+          aria-label="Fechar imagem"
           onclick="closeImageModal()"
         >
           ✕
@@ -363,7 +371,7 @@
 
     <section id="contact" class="section contact">
       <div class="container">
-        <h2 class="section__title">Contact</h2>
+        <h2 class="section__title">Contactos</h2>
         <div class="contact-info">
           <div class="contact-item">
             <span class="contact-item__label">Email:</span>
@@ -373,7 +381,7 @@
           </div>
           <div class="contact-item">
             <span class="contact-item__label">Phone:</span>
-            <a href="tel:+351935605657" class="contact-item__link">+351 935 605 657</a>
+            <a href="tel:+351935605657" class="contact-item__link">935 605 657</a>
           </div>
           <div class="contact-item">
             <span class="contact-item__label">LinkedIn:</span>

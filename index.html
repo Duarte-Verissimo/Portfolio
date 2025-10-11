@@ -11,7 +11,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/styles.css" />
-    <script src="js/main.js" defer></script>
+    <script src="/js/main.js" ></script>
   </head>
   <body>
 <header>
@@ -22,12 +22,14 @@
           <a href="#about" class="site-nav__link nav-link" role="menuitem"
             >Sobre</a
           >
-          <a
-            href="#experience"
+          <a href="#experience"
             class="site-nav__link nav-link"
             role="menuitem"
             >Experiência</a
           >
+          <a href="#education" class="site-nav__link nav-link" role="menuitem"
+            >Educação</a>
+
           <a href="#projects" class="site-nav__link nav-link" role="menuitem"
             >Projetos</a
           >
@@ -68,8 +70,8 @@
       <div id="mobile-nav" class="mobile-nav" aria-hidden="true">
         <div class="container mobile-nav__links">
           <a href="#about" class="mobile-nav__link nav-link">Sobre</a>
-          <a href="#experience" class="mobile-nav__link nav-link"
-            >Experiência</a>
+          <a href="#experience" class="mobile-nav__link nav-link">Experiência</a>
+          <a href="#education" class="mobile-nav__link nav-link">Educaçao</a>
           <a href="#projects" class="mobile-nav__link nav-link">Projetos</a>
           <a href="#contact" class="mobile-nav__link nav-link">Contactos</a>
         </div>
@@ -92,16 +94,6 @@
           </svg>
         </button>
       </div>
-      <div id="mobile-nav" class="mobile-nav" aria-hidden="true">
-        <div class="container mobile-nav__links">
-          <a href="#about" class="mobile-nav__link nav-link">Sobre</a>
-          <a href="#experience" class="mobile-nav__link nav-link"
-            >Experiência</a
-          >
-          <a href="#projects" class="mobile-nav__link nav-link">Projetos</a>
-          <a href="#contact" class="mobile-nav__link nav-link">Contactos</a>
-        </div>
-      </div>
     </nav>
   </header>
 
@@ -109,7 +101,7 @@
       <div class="container hero__inner">
         <h1 class="hero__title">Duarte Veríssimo</h1>
         <p class="hero__subtitle">
-          Junior Web Developer &amp; Estudante de Engenharia Informática
+          Web Developer &amp; Estudante de Engenharia Informática (2º ano)
         </p>
         <div class="hero__actions">
           <a
@@ -188,29 +180,30 @@
       <div class="container">
         <h2 class="section__title">Sobre Mim</h2>
         <div class="about__layout">
+          <figure class="about__photo">
+            <img
+              src="/images/foto-perfil.jpg"
+              alt="Retrato de Duarte Veríssimo"
+            />
+          </figure>
           <div class="about__text">
             <p>
-              Trabalho como Junior Web Developer desde março de 2024, onde
-              desenvolvo soluções front-end e full-stack web. Tenho experiência
-              comprovada no desenvolvimento de 10+ websites WordPress
-              customizados, integração de APIs e otimização de performance que
-              resultou em melhorias de até 30% no tempo de carregamento.
-            </p>
-            <p>
-              Paralelamente, estou a concluir a licenciatura em Engenharia
-              Informática na Universidade Lusófona, onde mantenho uma
-              classificação de 16/20 valores. O meu background em marketing
-              digital reforça a visão de produto e facilita a comunicação com
-              clientes e equipas de projeto.
-            </p>
-            <p>
-              Sou proativo, focado na resolução de problemas, com portfólio
-              público e orientação a resultados mensuráveis em ambientes
-              colaborativos.
+              Web Developer com experiência no desenvolvimento de websites WordPress e fortes bases em HTML, CSS, JavaScript e PHP.
+              Estudante de Engenharia Informática (2.º ano), atualmente a aprofundar os meus conhecimentos através do
+              desenvolvimento de aplicações em Next.js e React.
             </p>
           </div>
+        </div>
+      </div>
+    </section>
+
+
+
+          <section id="skills" class="section">
+            <div class="container">
+            <h2 class="section__title">Stack Técnica</h2>
           <div class="skills">
-            <span class="skills__heading">Stack Técnica</span>
+            
             <ul class="skills__list">
               <li class="skills__item">
                 <span class="skills__label">Front-end:</span> React,
@@ -240,6 +233,7 @@
           </div>
         </div>
       </div>
+      </div>
     </section>
 
     <section id="experience" class="section">
@@ -248,7 +242,7 @@
         <div class="timeline">
           <article class="timeline-item section-card">
             <div class="timeline-item__date">Mar 2024 - Presente</div>
-            <h3 class="timeline-item__role">Junior Web Developer</h3>
+            <h3 class="timeline-item__role">Web Developer</h3>
             <h4 class="timeline-item__company">
               Marketividade - Marketing, Comunicação e Vendas, Lda | Lisboa
             </h4>

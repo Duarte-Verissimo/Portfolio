@@ -112,12 +112,14 @@ window.addEventListener("scroll", () => {
 
 // Navbar scroll effect
 window.addEventListener("scroll", () => {
-  const navbar = document.querySelector("nav");
+  const navbar = document.querySelector(".site-nav");
   if (navbar) {
     if (window.scrollY > 50) {
-      navbar.style.backgroundColor = "rgba(18, 19, 20, 0.98)";
+      navbar.style.backgroundColor = "rgba(50, 59, 76, 0.98)";
+      navbar.style.boxShadow = "0 4px 20px rgba(0, 0, 0, 0.2)";
     } else {
-      navbar.style.backgroundColor = "rgba(18, 19, 20, 0.95)";
+      navbar.style.backgroundColor = "rgba(50, 59, 76, 0.95)";
+      navbar.style.boxShadow = "none";
     }
   }
 });
